@@ -1,0 +1,13 @@
+1. Home
+2. Estrategia de pruebas
+    * Todoist
+    * RedReader
+3. Pruebas exploratorias
+    * Todoist
+    * RedReader
+4. Pruebas E2E
+    * Todoist
+    * RedReader
+5. Pruebas Random
+    * Todoist
+    * RedReader
