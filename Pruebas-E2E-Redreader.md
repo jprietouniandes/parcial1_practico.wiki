@@ -16,9 +16,18 @@ Los escenarios que se van a correr son 11 dentro de los cuales se contemplan los
 * Restablecer aplicación a español.
 3. Ejecutar el script y obtener los resultados.
 A continuación relaciono unas imágenes y videos que demuestran la ejecución de los escenarios ejecutados:
+
 Escenarios en APK base:
 
+[Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeytest-habiticaMovil.mp4)
+
+![gif-E2E-redreaderBase](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeyTest-habiticaMovil.gif)
+
 Escenarios en APK modificada:
+
+[Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeytest-habiticaMovil.mp4)
+
+![gif-randomtest-redreaderModificado](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeyTest-habiticaMovil.gif)
 
 4. El script desarrollado es el siguiente:
 
