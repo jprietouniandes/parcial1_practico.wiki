@@ -1,4 +1,4 @@
-1. Home
+1. [Home](https://github.com/jprietouniandes/parcial1_practico/wiki)
 2. Estrategia de pruebas
     * Todoist
     * RedReader
