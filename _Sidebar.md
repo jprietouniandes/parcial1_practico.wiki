@@ -10,4 +10,4 @@
     * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-E2E-Redreader)
 5. [Pruebas Random](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random)
     * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Todoist)
-    * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Todoist)
+    * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Redreader)
