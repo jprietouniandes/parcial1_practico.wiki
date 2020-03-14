@@ -6,8 +6,8 @@
     * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-exploratorias-Todoist)
     * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-exploratorias-Redreader)
 4. Pruebas E2E
-    * Todoist (https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-E2E-Todoist)
-    * RedReader (https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-E2E-Redreader)
+    * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-E2E-Todoist)
+    * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-E2E-Redreader)
 5. Pruebas Random
-    * Todoist (https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Todoist)
-    * RedReader (https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Todoist)
+    * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Todoist)
+    * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Todoist)
