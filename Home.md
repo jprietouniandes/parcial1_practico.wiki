@@ -1,4 +1,6 @@
 Parcial practico (Johan Prieto - Ana Espinosa)
-# Estrategia de pruebas
 # Todoist
+## Estrategia de pruebas
+
 # RedReader
+## Estrategia de pruebas
