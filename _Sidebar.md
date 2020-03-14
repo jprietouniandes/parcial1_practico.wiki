@@ -1,7 +1,7 @@
 1. [Home](https://github.com/jprietouniandes/parcial1_practico/wiki)
 2. [Estrategia de pruebas](https://github.com/jprietouniandes/parcial1_practico/wiki/Estrategia-de-prueba)
     * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Estrategias-de-pruebas-Todoist)
-    * RedReader
+    * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Estrategias-de-pruebas-RedReader)
 3. Pruebas exploratorias
     * Todoist
     * RedReader
