@@ -3,7 +3,7 @@
     * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Estrategias-de-pruebas-Todoist)
     * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Estrategias-de-pruebas-RedReader)
 3. Pruebas exploratorias
-    * Todoist
+    * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-exploratorias-Todoist)
     * RedReader
 4. Pruebas E2E
     * Todoist
