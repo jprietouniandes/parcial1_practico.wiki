@@ -1,4 +1,4 @@
-Con el fin de conocer el funcionamiento de las aplicaciones se realizan pruebas exploratorias manuales. Con esto se pretende identificar los flujos de navegación, funcionalidades y posibles comportamientos extraños. También, esta primera fase permitirá identificar las funcionalidades sobre las que se van a realizar pruebas automatizadas.
+Con el objetivo de identificar errores de una manera mas enfocada vamos a realizar la implementación de BDT, ya que después de las pruebas exploratorias hemos identificado los comportamientos tanto de la aplicación como de la página web y estamos en condiciones de generar pasos y escenarios que se deben cumplir de una manera satisfactoria. Primero vamos a proceder a realizar las pruebas manuales y en base a ello procedemos a la automatización de la misma. Con esto se pretende probar los flujos de navegación, funcionalidades y posibles comportamientos inadecuados. 
 
 * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-E2E-Todoist)
 * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-E2E-Redreader)
