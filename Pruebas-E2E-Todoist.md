@@ -24,120 +24,106 @@ A continuación relaciono unas imágenes y videos que demuestran la ejecución d
 
 ![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_original.gif)
 
-4. El script desarrollado es el siguiente:
+4. El script desarrollado para funcionalidades core es el que esta a continuación, los demas scripts estan en el repositorio:
 
-`Feature: Encontrar 10 errores en ReadReader` 
+   
+       `describe('todoist E2E testing', function () {
 
-    Scenario: Encontar los temas de la aplicación
+        before(() => {
+          cy.visit('https://todoist.com/')
+        });`
 
-     Given I wait to see "RedReader"
-     When I click on screen 95% from the left and 10% from the top
-     When I click on screen 95% from the left and 10% from the top
-     And I press "Temas"
-     Then I should see "Rojo"
+       it('Login successful', function () {
+         login()
+        })
 
-    Scenario: Encontar Subreddits suscritos en página de bienvenida
+       it('addTask successful', function () {
+         addTask()
+        })
 
-     Given I wait to see "RedReader"
-     And I press "Cerrar"
-     Then I should see "Subreddits suscritos"
+       it('editTask successful', function () {
+         editTask()
+       })
 
-    Scenario: Verificar funcionamiento del boton cuentas
+       it('addsubtask successful', function () {
+         addSubTask()
+       })
 
-     Given I wait to see "RedReader"
-     When I click on screen 95% from the left and 10% from the top
-     And I press "Cuentas"
-     Then I should see "Cuentas de Reddit"
+       it('edit subtask successful', function () {
+         editSubTask()
+       })
 
-    Scenario: Verificar funcionamiento del boton novedades en la funcionalidad de preferencias
+       it('delete subtask successful', function () {
+        deleteSubTask()
+       })
 
-     Given I wait to see "RedReader"
-     When I click on screen 95% from the left and 10% from the top
-     And I press "Preferencias"
-     And I press "Acerca de"
-     And I press "Novedades"
-     Then I should see "Fix"
+       it('Complete subtask successful', function () {
+       completeSubTask()
+       })
 
-    Scenario: Verificar funcionamiento del boton de cambio de apariencia en preferencias
+       it('Complete task successful', function () {
+       completeTask()
+       })
 
-     Given I wait to see "RedReader"
-     When I click on screen 95% from the left and 10% from the top
-     And I press "Preferencias"
-     And I press "Apariencia"
-     And I click on screen 10% from the left and 35% from the top
-     And I press "Verde"
-     And I click on screen 10% from the left and 10% from the top
-     And I click on screen 10% from the left and 10% from the top
-     Then I should see "Página principal"
+       })
 
-    Scenario: Verificar funcionamiento del boton que cambia el color de la barra de navegacion
-
-     Given I wait to see "RedReader"
-     When I click on screen 95% from the left and 10% from the top
-     And I press "Preferencias"
-     And I press "Apariencia"
-     And I press "Color de la barra de navegación"
-     And I press "Primario (claro)"
-     And I click on screen 10% from the left and 10% from the top
-     And I click on screen 10% from the left and 10% from the top
-     Then I should see "Página principal"
-
-    Scenario: Verificar funcionamiento del boton que cambia el idioma de la aplicacion
-
-      Given I wait to see "RedReader"
-      When I click on screen 95% from the left and 10% from the top
-      And I press "Preferencias"
-      And I press "Apariencia"
-      And I press "Idioma"
-      And I press "English"
-      And I click on screen 10% from the left and 10% from the top
-      And I click on screen 10% from the left and 10% from the top
-      Then I should see "Front Page"
-
-    Scenario: Restablecer aplicación a español
-
-       Given I wait to see "RedReader"
-       When I click on screen 95% from the left and 5% from the top
-       And I press "Settings"
-       And I press "Appearance"
-       And I press "Language"
-       And I press "Español"
-       And I click on screen 10% from the left and 10% from the top
-       And I click on screen 10% from the left and 10% from the top
-       Then I should see "Página principal"
-
-    Scenario: Verificar funcionamiento del boton que oculta barra de estado de Android
-
-       Given I wait to see "RedReader"
-       When I click on screen 95% from the left and 10% from the top
-       And I press "Preferencias"
-       And I press "Apariencia"
-       And I press "Ocultar la barra de estado de Android"
-       And I click on screen 10% from the left and 10% from the top
-       And I click on screen 10% from the left and 10% from the top
-       Then I should see "Página principal"
-
-    Scenario: Restablecer funcionamiento del botón que oculta barra de estado de Android
-
-       Given I wait to see "RedReader"
-       When I click on screen 95% from the left and 5% from the top
-       And I press "Preferencias"
-       And I press "Apariencia"
-       And I press "Ocultar la barra de estado de Android"
-       And I click on screen 10% from the left and 10% from the top
-       And I click on screen 10% from the left and 10% from the top
-       Then I should see "Página principal"
-
-    Scenario: Verificar funcionamiento del botón que muestra la barra de herramientas al fondo de la aplicación y no al inicio como esta por defecto
-
-       Given I wait to see "RedReader"
-       When I click on screen 95% from the left and 10% from the top
-       And I press "Preferencias"
-       And I press "Apariencia"
-       And I press "Show Toolbar at Bottom"
-       And I click on screen 10% from the left and 10% from the top
-       And I click on screen 10% from the left and 10% from the top
-       Then I should see "Página principal"
+       function login() {
+        cy.wait(3000)
+        cy.contains('Login').click()
+        cy.wait(2000)
+        //Lineas nuevas  
+        cy.get('#email').click().type("am.espinosa11@uniandes.edu.co")
+        cy.wait(2000)
+        cy.get('#password').click().type("test123*")
+        cy.wait(2000)
+        cy.get('button').contains('Log in').click()
+       }
+       function addTask() {
+        cy.wait(4000)
+        cy.get('.agenda_add_task > .action').click()
+        cy.get('.DraftEditor-root').click().type("Leer")
+        cy.contains('Añadir tarea').click()
+       }
+       function editTask() {
+        cy.wait(3000)
+        cy.get('.task_item_content_text').eq(0).click()
+        cy.get('.public-DraftStyleDefault-block').click().clear()
+        cy.get('.DraftEditor-root').click().type("Escribir")
+        cy.contains('Guardar').click()
+       }
+       function addSubTask() {
+        cy.wait(2000)
+        cy.get('.task_item_actions > .task_info > .form_action_icon').eq(0).click()
+        cy.wait(2000)
+        cy.get('.plus_add_button').click()
+        cy.get('.DraftEditor-root').click().type("Escribir en ingles")
+        cy.get('.item_editor_submit').click()
+       }
+       function editSubTask() {
+        cy.wait(2000)
+        cy.get('.task_list_item__content').eq(0).click()
+        cy.get('.public-DraftStyleDefault-block').click().clear()
+        cy.wait(2000)
+        cy.get('.DraftEditor-root').click().type("Escribir en frances")
+        cy.wait(2000)
+        cy.contains('Guardar').click()
+       }
+       function deleteSubTask() {
+        cy.wait(2000)
+        cy.get('.task_list_item__actions > [data-testid=more_menu]').eq(0).click()
+        cy.get('.danger_menu').click()
+        cy.wait(2000)
+        cy.get('.ist_button_red').click()
+       }
+       function completeSubTask() {
+        cy.wait(2000)
+        cy.get('.task_list_item > .item_checkbox').eq(0).click()
+        cy.get('.icon_close').click()
+       }
+       function completeTask() {
+        cy.wait(2000)
+        cy.get('.ist_checkbox').eq(0).click()
+       }
 
 **Resultados**
 
