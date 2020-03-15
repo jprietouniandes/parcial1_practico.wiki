@@ -6,8 +6,6 @@ Todoist es una aplicación de productividad que permite gestionar tareas. Una de
 ## Funcionalidades 
 Para comenzar con las pruebas se va a comenzar por crear una cuenta y descubrir las funcionalidades de esta. A continuación, se muestra un vídeo con las pruebas realizadas y los resultados obtenidos. 
 
-GIF
-
 Vídeo completo: https://youtu.be/d0QT1dzfiyE
  
 * Login
