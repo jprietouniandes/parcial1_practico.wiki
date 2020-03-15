@@ -20,45 +20,31 @@ RedReader está construido con Gradle. Se requieren varias dependencias (y se en
 
 
 ## Funcionalidades 
-Para comenzar con las pruebas se va a comenzar por crear una cuenta y descubrir las funcionalidades de esta. A continuación, se muestra un vídeo con las pruebas realizadas y los resultados obtenidos. 
-
-GIF
-
-Vídeo completo: https://youtu.be/d0QT1dzfiyE
+Para comenzar con las pruebas se va a comenzar por crear una cuenta y descubrir las funcionalidades de esta. A continuación, se enuncian caraterísticas exploradas en la aplicación.
  
-* Login
-* Registro
-* Crear tarea
-* Editar tarea
-* Eliminar tarea
-* Completar tarea
-* Crear subtarea
+* Creación de cuenta
+* Temas
+* Preferencias
+* Apariencia
+* Sureddits suscritos
+* Buscar publicación
+* Comentar publicación
 * Editar subtarea
-* Eliminar subtarea
-* Completar subtarea
-* Crear proyecto
-* Editar proyecto
-* Borrar proyecto
-* Crear sección
-* Mover sección
-* Visualizar tareas de hoy
-* Visualizar inbox
-* Visualizar tareas de los próximos 7 días
-* Enviar invitación a colaboradores de un proyecto
-* Cambiar tema
-* Visualizar ajustes(sección de configuración)
-* Editar ajustes
+* Versiones anteriores
+* Tipos de subreddit
+* Enviar publicación
+* Todos los subreddits
 
 A partir de estas pruebas exploratorias fue posible encontrar los siguientes errores en comparaciones de APK:
 
 * La opción tema de la aplicación esta cambiada con la opción cuentas.
-* Se encontraron diferencias visuales en los textos de la página de bienvenida (Subredits suscritos y color del panel superior)
+* Se encontraron diferencias visuales en los textos de la página de bienvenida (Subreddits suscritos y color del panel superior)
 * El botón de cuentas no sirve.
 * El botón de novedades en preferencias no funciona.
 * Las funciones que se encuentran dentro de apariencia en preferencias fallan cuando se setean nuevos valores, la aplicación se reinicia.
 * Al cambiar de idioma la aplicación esta falla facilmente y se reinicia.
 * Hay muchos textos que al setearse otro idioma siempre quedan en ingles.
-* La aplicacion muestra excepciones de conexión cuando la red es cortada, pero es un texto ilegible para el usuario.
+* La aplicación muestra excepciones de conexión cuando la red es cortada, pero es un texto ilegible para el usuario.
 
 ## Funcionalidades Core:
 * Creación de cuenta
