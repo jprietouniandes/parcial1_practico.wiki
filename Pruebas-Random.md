@@ -1,4 +1,4 @@
-Con el fin de conocer el funcionamiento de las aplicaciones se realizan pruebas exploratorias manuales. Con esto se pretende identificar los flujos de navegación, funcionalidades y posibles comportamientos extraños. También, esta primera fase permitirá identificar las funcionalidades sobre las que se van a realizar pruebas automatizadas.
+En este apartado ejecutamos pruebas random durante mas de una hora tanto para la parte web como para la aplicación y a continuación encontraremos sus respectivos resultados.
 
 * [Todoist](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Todoist)
 * [RedReader](https://github.com/jprietouniandes/parcial1_practico/wiki/Pruebas-Random-Redreader)
