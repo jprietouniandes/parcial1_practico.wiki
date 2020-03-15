@@ -56,4 +56,22 @@ A partir de estas pruebas exploratorias fue posible encontrar los siguientes err
 * Fijar publicaciones en menu principal
 * Subredits suscritos
 
-## Diagrama de navegación
+## Flujo de pantallas principales para pruebas
+
+![jpg-exploratorias-apk1](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/8.jpg)
+
+![jpg-exploratorias-apk2](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/2.jpg)
+
+![jpg-exploratorias-apk3](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/3.jpg)
+
+![jpg-exploratorias-apk5](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/4.jpg)
+
+![jpg-exploratorias-apk6](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/5.jpg)
+
+![jpg-exploratorias-apk7](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/6.jpg)
+
+![jpg-exploratorias-apk8](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/7.jpg)
+
+![jpg-exploratorias-apk10](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/9.jpg)
+
+![jpg-exploratorias-apk11](https://github.com/jprietouniandes/parcial1_practico/blob/master/apkExploratorias/10.jpg)
