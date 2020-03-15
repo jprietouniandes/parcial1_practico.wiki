@@ -19,15 +19,15 @@ A continuación relaciono unas imágenes y videos que demuestran la ejecución d
 
 Escenarios en APK base:
 
-[Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeytest-habiticaMovil.mp4)
+[Click aqui para descargar directamente el video.](https://drive.google.com/file/d/1ew-x9c_BE8UcWPWqd87Vb8NKqqaFRju-/view?usp=sharing)
 
-![gif-E2E-redreaderBase](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeyTest-habiticaMovil.gif)
+![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_original.gif)
 
 Escenarios en APK modificada:
 
-[Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeytest-habiticaMovil.mp4)
+[Click aqui para descargar directamente el video.](https://drive.google.com/file/d/1hnuZBGTqbqjJKSDbVEuagjUbkb_rNI3m/view?usp=sharing)
 
-![gif-randomtest-redreaderModificado](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeyTest-habiticaMovil.gif)
+![gif-randomtest-redreaderModificado](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_modificada.gif)
 
 4. El script desarrollado es el siguiente:
 
