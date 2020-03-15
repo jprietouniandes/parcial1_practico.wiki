@@ -129,9 +129,15 @@ A continuación relaciono unas imágenes y videos que demuestran la ejecución d
 
 **Resultados**
 
-Las pruebas E2E sobre la aplicación nos han dado resultados bastante efectivos ya que nos simplifica la lógica de pruebas teniendo en cuenta que hay casos que se deben cumplir con respecto al comportamientos que no estan presentes teniendo en cuenta la aplicación base, estas pruebas se han tomado como pruebas de regresión en las cuales también encontramos detalles de colores en la pantalla como lo muestra la siguiente foto. 
+Las pruebas E2E sobre la aplicación web nos han dado resultados interesantes aunque bastante anormales en cuanto al tema de la creación de usuario. para la prueba de login ocasionalmente sale **CSRF tokens mismatch**, lo que nos indica que no es un error controlado cuando falta alguno de los campos para el login, lo cual se evidencia en el video del apartado 2 de esta página. Con respecto al cambio de estado de finalizado de una subtarea/ tarea y volver al estado de no finalizada, se duplica la subtarea/ tarea y no deja modificar una de las dos copias, lo anterior visto desde las pruebas exploratorias. Finalmente para el tema de la creación de usuario experimentamos problemas de primera mano en el chrome del MAC, el reporte nos dice que hay excepciones no controladas que son evidentes en la consola del navegador trabajando de manera normal, por lo cual el script creado no funciono para el google chrome del MAC, a continuación se encuentran unas imágenes que describen el comportamiento inesperado de la página web al ejecutar el script de creación de usuario. 
 
-![pbg-vrt-redreader](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/vrtApk.png)
+### Error en script
 
-El proceso de montaje de scripts ha sido exitoso y efectivo para nuestro proceso con la aplicación, pero debe quedar mas abierto para poder reutilizarlo en casos similares.
+![pbg-vrt-redreader](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/createUserError1.png)
+
+### Consola en condiciones normales de la página web en creación de usuario
+
+![pbg-vrt-redreader](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/createUserError2.png)
+
+La tarea de montaje de scripts ha sido exitosa y efectiva para nuestro proceso con la página web, pero para llevar a cabo unas pruebas mas elaboradas como pruebas de aceptación se necesita mucho mas tiempo y elaboración acertada de scripts, en nuestro caso al hacer pruebas de sistema, el objetivo se cumplió probando funcionalidades core.
 
