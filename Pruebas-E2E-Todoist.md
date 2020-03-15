@@ -22,7 +22,7 @@ A continuación relaciono unas imágenes y videos que demuestran la ejecución d
 
 [Click aqui video funcionalidades core.](https://drive.google.com/file/d/1R1BevSLIgQGnD6DbGyCoKqoStMlef25N/view?usp=sharing)
 
-![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_original.gif)
+![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/loginTestTodoist.gif)
 
 4. El script desarrollado para funcionalidades core es el que esta a continuación, los demas scripts estan en el repositorio (createuserTodoist.js y loginTodoist.js):
 
