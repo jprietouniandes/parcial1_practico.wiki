@@ -24,7 +24,7 @@ A continuación relaciono unas imágenes y videos que demuestran la ejecución d
 
 ![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_original.gif)
 
-4. El script desarrollado para funcionalidades core es el que esta a continuación, los demas scripts estan en el repositorio:
+4. El script desarrollado para funcionalidades core es el que esta a continuación, los demas scripts estan en el repositorio (createuserTodoist.js y loginTodoist.js):
 
    
        `describe('todoist E2E testing', function () {
