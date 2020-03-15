@@ -21,13 +21,13 @@ Escenarios en APK base:
 
 [Click aqui para descargar directamente el video.](https://drive.google.com/file/d/1ew-x9c_BE8UcWPWqd87Vb8NKqqaFRju-/view?usp=sharing)
 
-![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_original.gif)
+![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/apk_original.gif)
 
 Escenarios en APK modificada:
 
 [Click aqui para descargar directamente el video.](https://drive.google.com/file/d/1hnuZBGTqbqjJKSDbVEuagjUbkb_rNI3m/view?usp=sharing)
 
-![gif-randomtest-redreaderModificado](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_modificada.gif)
+![gif-randomtest-redreaderModificado](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/apk_modificada.gif)
 
 4. El script desarrollado es el siguiente:
 
@@ -148,7 +148,7 @@ Escenarios en APK modificada:
 
 Las pruebas E2E sobre la aplicación nos han dado resultados bastante efectivos ya que nos simplifica la lógica de pruebas teniendo en cuenta que hay casos que se deben cumplir con respecto al comportamientos que no estan presentes teniendo en cuenta la aplicación base, estas pruebas se han tomado como pruebas de regresión en las cuales también encontramos detalles de colores en la pantalla como lo muestra la siguiente foto. 
 
-![pbg-vrt-redreader](https://github.com/jprietouniandes/parcial1_practico/blob/master/vrtApk.png)
+![pbg-vrt-redreader](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/vrtApk.png)
 
 El proceso de montaje de scripts ha sido exitoso y efectivo para nuestro proceso con la aplicación, pero debe quedar mas abierto para poder reutilizarlo en casos similares.
 
