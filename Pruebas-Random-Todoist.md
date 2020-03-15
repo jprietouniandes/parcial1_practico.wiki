@@ -4,5 +4,5 @@ Las pruebas se han ejecutado con cypress se han lanzado mas de 100000 eventos en
 
 [Click aqui para descargar directamente el video.](https://drive.google.com/file/d/1SbksGq9UOCb3XSfYrEWNhYvQmKFeVxjQ/view?usp=sharing)
 
-![gif-E2E-randomTodoist](https://github.com/jprietouniandes/parcial1_practico/blob/master/randomTodoist.gif)
+![gif-E2E-randomTodoist](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/randomTodoist.gif)
 
