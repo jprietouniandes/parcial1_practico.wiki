@@ -49,19 +49,25 @@ Vídeo completo: https://youtu.be/d0QT1dzfiyE
 * Visualizar ajustes(sección de configuración)
 * Editar ajustes
 
-A partir de estas pruebas exploratorias fue posible encontrar los siguientes errores:
-1. Al completar una subtarea/ tarea y volver al estado de no finalizada, se duplica la subtarea/ tarea y no deja modificar una de las dos copias.
+A partir de estas pruebas exploratorias fue posible encontrar los siguientes errores en comparaciones de APK:
+
+* La opción tema de la aplicación esta cambiada con la opción cuentas.
+* Se encontraron diferencias visuales en los textos de la página de bienvenida (Subredits suscritos y color del panel superior)
+* El botón de cuentas no sirve.
+* El botón de novedades en preferencias no funciona.
+* Las funciones que se encuentran dentro de apariencia en preferencias fallan cuando se setean nuevos valores, la aplicación se reinicia.
+* Al cambiar de idioma la aplicación esta falla facilmente y se reinicia.
+* Hay muchos textos que al setearse otro idioma siempre quedan en ingles.
+* La aplicacion muestra excepciones de conexión cuando la red es cortada, pero es un texto ilegible para el usuario.
 
 ## Funcionalidades Core:
-* Login
-* Registro
-* Crear tarea
-* Editar tarea
-* Eliminar tarea
-* Completar tarea
-* Crear subtarea
-* Editar subtarea
-* Eliminar subtarea
-* Completar subtarea
+* Creación de cuenta
+* Temas de la aplicacion
+* Preferencias
+* página principal
+* Busqueda de publicaciones
+* Contestar publicaciones
+* Fijar publicaciones en menu principal
+* Subredits suscritos
 
 ## Diagrama de navegación
