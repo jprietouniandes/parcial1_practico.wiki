@@ -20,9 +20,11 @@ A continuación relaciono unas imágenes y videos que demuestran la ejecución d
 
 [Click video login.](https://drive.google.com/file/d/14ies3geKMYomGvFZK6RfdT5CuE9klMEp/view?usp=sharing)
 
+![gif-E2E-TODOIST](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/loginTestTodoist.gif)
+
 [Click aqui video funcionalidades core.](https://drive.google.com/file/d/1R1BevSLIgQGnD6DbGyCoKqoStMlef25N/view?usp=sharing)
 
-![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/loginTestTodoist.gif)
+![gif-E2E-TODOIST2](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/coresTasksTodoist.gif)
 
 4. El script desarrollado para funcionalidades core es el que esta a continuación, los demas scripts estan en el repositorio (createuserTodoist.js y loginTodoist.js):
 
