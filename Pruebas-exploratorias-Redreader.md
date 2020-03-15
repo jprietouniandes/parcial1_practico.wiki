@@ -20,7 +20,7 @@ RedReader está construido con Gradle. Se requieren varias dependencias (y se en
 
 
 ## Funcionalidades 
-Para comenzar con las pruebas se va a comenzar por crear una cuenta y descubrir las funcionalidades de esta. A continuación, se enuncian caraterísticas exploradas en la aplicación.
+Para comenzar con las prueba vamos a crear una cuenta y descubrir las funcionalidades de esta. A continuación, se enuncian caraterísticas exploradas en la aplicación.
  
 * Creación de cuenta
 * Temas
