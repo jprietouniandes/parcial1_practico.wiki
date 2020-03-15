@@ -2,33 +2,25 @@ Para la parte web hemos decidido utilizar Cypress para la ejecución de pruebas 
 
 1. Descarga de cypress para pc MAC.
 2. Crear un conjunto de pruebas con escenarios contemplados después de realizar las pruebas exploratorias.
-Los escenarios que se van a correr son 5 los cuales se enuncian a continuación:
+Los escenarios que se van a correr son 10 los cuales se enuncian a continuación:
 
-* Cambiar tema de la aplicación.
-* Encontrar las diferencias visuales en los textos de la página de bienvenida (Subredits suscritos)
-* Verificar flujo del botón de cuentas.
-* Verificar funcionamiento del botón novedades en la funcionalidad de preferencias.
-* Verificar funcionamiento del botón de cambia la apariencia en preferencias.
-* Verificar funcionamiento del botón que cambia el color de la barra de navegación.
-* Verificar funcionamiento del botón que cambia el idioma de la aplicación.
-* Verificar funcionamiento del botón que oculta barra de estado de Android.
-* Verificar funcionamiento del botón que muestra la barra de herramientas al fondo de la aplicación y no al inicio como esta por defecto.
-* Restablecer funcionamiento del botón que oculta barra de estado de Android.
-* Restablecer aplicación a español.
+* Login
+* Registro
+* Crear tarea
+* Editar tarea
+* Eliminar tarea
+* Completar tarea
+* Crear subtarea
+* Editar subtarea
+* Eliminar subtarea
+* Completar subtarea
+
 3. Ejecutar el script y obtener los resultados.
 A continuación relaciono unas imágenes y videos que demuestran la ejecución de los escenarios ejecutados:
-
-Escenarios en APK base:
 
 [Click aqui para descargar directamente el video.](https://drive.google.com/file/d/1ew-x9c_BE8UcWPWqd87Vb8NKqqaFRju-/view?usp=sharing)
 
 ![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_original.gif)
-
-Escenarios en APK modificada:
-
-[Click aqui para descargar directamente el video.](https://drive.google.com/file/d/1hnuZBGTqbqjJKSDbVEuagjUbkb_rNI3m/view?usp=sharing)
-
-![gif-randomtest-redreaderModificado](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_modificada.gif)
 
 4. El script desarrollado es el siguiente:
 
