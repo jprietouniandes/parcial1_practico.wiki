@@ -18,7 +18,9 @@ Los escenarios que se van a correr son 10 los cuales se enuncian a continuación
 3. Ejecutar el script y obtener los resultados.
 A continuación relaciono unas imágenes y videos que demuestran la ejecución de los escenarios ejecutados:
 
-[Click aqui para descargar directamente el video.](https://drive.google.com/file/d/1ew-x9c_BE8UcWPWqd87Vb8NKqqaFRju-/view?usp=sharing)
+[Click video login.](https://drive.google.com/file/d/14ies3geKMYomGvFZK6RfdT5CuE9klMEp/view?usp=sharing)
+
+[Click aqui videos funcionalidades core.](https://drive.google.com/file/d/1R1BevSLIgQGnD6DbGyCoKqoStMlef25N/view?usp=sharing)
 
 ![gif-E2E-redreaderBase](https://github.com/jprietouniandes/parcial1_practico/blob/master/apk_original.gif)
 
