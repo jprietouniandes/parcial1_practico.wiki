@@ -122,7 +122,7 @@ Escenarios en APK modificada:
        And I click on screen 10% from the left and 10% from the top
        Then I should see "Página principal"
 
-    Scenario: Restablecer funcionamiento del boton que oculta barra de estado de Android
+    Scenario: Restablecer funcionamiento del botón que oculta barra de estado de Android
 
        Given I wait to see "RedReader"
        When I click on screen 95% from the left and 5% from the top
@@ -133,7 +133,7 @@ Escenarios en APK modificada:
        And I click on screen 10% from the left and 10% from the top
        Then I should see "Página principal"
 
-    Scenario: Verificar funcionamiento del boton que muestra la barra de herramientas al fondo de la aplicacion y no al inicio como esta por defecto
+    Scenario: Verificar funcionamiento del botón que muestra la barra de herramientas al fondo de la aplicación y no al inicio como esta por defecto
 
        Given I wait to see "RedReader"
        When I click on screen 95% from the left and 10% from the top
@@ -148,6 +148,7 @@ Escenarios en APK modificada:
 
 Las pruebas E2E sobre la aplicación nos ha dado resultados bastante efectivos ya que nos simplifica la lógica de pruebas teniendo en cuenta que hay casos que se deben cumplir con respecto al comportamientos que no estan presentes teniendo en cuenta la aplicación base, estas pruebas se han tomado como pruebas de regresión en las cuales también encontramos detalles de colores en la pantalla como lo muestra la siguiente foto. 
 
+![pbg-vrt-redreader](https://github.com/jprietouniandes/parcial1_practico/blob/master/vrtApk.png)
 
-El proceso de montaje de scripts ha sido exitoso y efectivo para nuestro proceso con la aplicación, pero debe quedar mas abierto para podoer reutilizar es casos similares.
+El proceso de montaje de scripts ha sido exitoso y efectivo para nuestro proceso con la aplicación, pero debe quedar mas abierto para poder reutilizar es casos similares.
 
