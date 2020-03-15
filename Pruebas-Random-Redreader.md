@@ -4,6 +4,6 @@ Las pruebas se han ejecutado con el monkey de android, para llevar estas a cabo 
 
 [Click aqui para descargar directamente el video.](https://drive.google.com/file/d/14zNCPj9CeyozmmwVI5QgdVVmkIBno_SM/view?usp=sharing)
 
-![gif-E2E-randomRedReader](https://github.com/jprietouniandes/parcial1_practico/blob/master/monkeyParcial.gif)
+![gif-E2E-randomRedReader](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/monkeyParcial.gif)
 
 Finalmente concluimos que este tipo de prueba no es la adecuada para escenarios predefinidos o de regresión.
