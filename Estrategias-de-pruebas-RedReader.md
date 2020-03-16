@@ -4,7 +4,7 @@
   * ### Recursos disponibles
 
 Para estas pruebas se cuenta un tester con 8 horas disponibles para realizar la documentación y las pruebas. En horas 
-    maquina se van a contar con X horas.
+    maquina se van a contar con 10 horas.
 
     La máquina en la cual se van a realizar las pruebas tiene las siguientes especificaciones.
 
