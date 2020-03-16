@@ -146,7 +146,7 @@ Escenarios en APK modificada:
 
 **Resultados**
 
-Las pruebas E2E sobre la aplicación nos han dado resultados bastante efectivos ya que nos simplifica la lógica de pruebas teniendo en cuenta que hay casos que se deben cumplir con respecto al comportamientos que no estan presentes teniendo en cuenta la aplicación base, estas pruebas se han tomado como pruebas de regresión en las cuales también encontramos detalles de colores en la pantalla como lo muestra la siguiente foto. 
+Las pruebas E2E sobre la aplicación nos han dado resultados bastante efectivos ya que nos simplifica la lógica de pruebas teniendo en cuenta que hay casos que se deben cumplir con respecto a comportamientos que no estan presentes teniendo en cuenta la aplicación base, estas pruebas se han tomado como pruebas de regresión en las cuales también encontramos detalles de colores en la pantalla como lo muestra la siguiente foto. 
 
 ![pbg-vrt-redreader](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/vrtApk.png)
 
