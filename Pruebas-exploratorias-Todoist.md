@@ -48,3 +48,4 @@ A partir de estas pruebas exploratorias fue posible encontrar los siguientes err
 
 ## Diagrama de navegación
 
+![jpeg-exploratorias-todoist](https://github.com/jprietouniandes/parcial1_practico/blob/master/imagenes/diagramaFlujo.jpg)
